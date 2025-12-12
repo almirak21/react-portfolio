@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color: white;
+}
+
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  padding:15px 40px;
+  background:rgba(0,0,0,.6);
+}
+
+.navbar ul {
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+.section {
+  padding:80px 20px;
+  text-align:center;
+}
+
+.card {
+  background:rgba(255,255,255,.1);
+  padding:30px;
+  border-radius:20px;
+  max-width:700px;
+  margin:auto;
+}
+
+.project-card, .cert-card {
+  background:rgba(255,255,255,.15);
+  padding:20px;
+  border-radius:18px;
+  margin:15px auto;
+  max-width:350px;
+}
+
+img {
+  width:100%;
+  border-radius:12px;
+}
+
+.skills-grid {
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.badges {
+  margin-top:15px;
+}
+
+.badge {
+  padding:6px 14px;
+  border-radius:20px;
+  background:#00eaff;
+  color:black;
+  margin:5px;
+  display:inline-block;
+}
+
+.btn {
+  padding:12px 30px;
+  border-radius:30px;
+  background:#00eaff;
+  text-decoration:none;
+  color:black;
+  display:inline-block;
+}
+
+.filter-buttons button {
+  margin:5px;
+  padding:8px 16px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
